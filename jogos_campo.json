@@ -1,0 +1,486 @@
+{
+  "field_games": [
+    {
+      "data": "2026-05-16",
+      "adversario": "ACOPAM B",
+      "regiao": "ZN",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-05-23",
+      "adversario": "CESPOA",
+      "regiao": "ZS",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-06-06",
+      "adversario": "FC Triunfo",
+      "regiao": "Canoas",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-06-20",
+      "adversario": "La Barca",
+      "regiao": "ZS",
+      "placar_fdq": 3,
+      "placar_adv": 5,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-07-04",
+      "adversario": "Hermanos",
+      "regiao": "ZN",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-07-18",
+      "adversario": "Colo-Colo",
+      "regiao": "ZS",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": "",
+      "cancelado": true
+    },
+    {
+      "data": "2026-08-22",
+      "adversario": "Celeste",
+      "regiao": "Canoas",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-09-05",
+      "adversario": "Fiorentina",
+      "regiao": "Canoas",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-09-26",
+      "adversario": "ACOPAM B",
+      "regiao": "ZN",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-10-10",
+      "adversario": "Alambik",
+      "regiao": "Viamão",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": "",
+      "cancelado": true
+    },
+    {
+      "data": "2026-10-24",
+      "adversario": "Polares",
+      "regiao": "Canoas",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-10-31",
+      "adversario": "Colo-Colo",
+      "regiao": "ZS",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-11-07",
+      "adversario": "La Barca",
+      "regiao": "ZS",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2026-11-21",
+      "adversario": "Hermanos",
+      "regiao": "ZN",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-03-06",
+      "adversario": "La Barca",
+      "regiao": "ZS",
+      "local": "Bertaço - POA/ZS",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-03-20",
+      "adversario": "Polares",
+      "regiao": "Canoas",
+      "local": "CEPE - Canoas",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-04-03",
+      "adversario": "Fiorentina",
+      "regiao": "Canoas",
+      "local": "CEPE - Canoas",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-10-23",
+      "adversario": "Polares",
+      "regiao": "Canoas",
+      "local": "CEPE - Canoas",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-11-27",
+      "adversario": "La Barca",
+      "regiao": "ZS",
+      "local": "Bertaço - POA/ZS",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    },
+    {
+      "data": "2027-12-04",
+      "adversario": "Fiorentina",
+      "regiao": "Canoas",
+      "local": "CEPE - Canoas",
+      "horario": "10:00",
+      "placar_fdq": null,
+      "placar_adv": null,
+      "gols": [],
+      "obs": ""
+    }
+  ],
+  "society": [
+    "2026-05-28",
+    "2026-06-11",
+    "2026-06-25",
+    "2026-07-09",
+    "2026-07-23",
+    "2026-07-30",
+    "2026-08-06",
+    "2026-08-13",
+    "2026-08-20",
+    "2026-08-26",
+    "2026-09-10",
+    "2026-09-17",
+    "2026-10-01",
+    "2026-10-15",
+    "2026-11-12",
+    "2026-10-08",
+    "2026-11-05",
+    "2026-11-26"
+  ],
+  "society_horarios": {
+    "2026-08-20": "20:30"
+  },
+  "clubes": [
+    {
+      "data": "2026-08-22",
+      "hora": "18:30",
+      "time": "Inter",
+      "adversario": "Atlético-MG",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Arena MRV"
+    },
+    {
+      "data": "2026-08-23",
+      "hora": "16:00",
+      "time": "Grêmio",
+      "adversario": "Red Bull Bragantino",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Nabi Abi Chedid"
+    },
+    {
+      "data": "2026-08-27",
+      "hora": "20:00",
+      "time": "Grenal",
+      "competicao": "Copa do Brasil (ida)",
+      "local": "Beira-Rio",
+      "mandante": "Inter",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-08-30",
+      "hora": "18:30",
+      "time": "Grêmio",
+      "adversario": "Chapecoense",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-08-30",
+      "hora": "19:30",
+      "time": "Inter",
+      "adversario": "Bahia",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Arena Fonte Nova"
+    },
+    {
+      "data": "2026-09-03",
+      "hora": "20:00",
+      "time": "Grenal",
+      "competicao": "Copa do Brasil (volta)",
+      "local": "Arena",
+      "mandante": "Grêmio",
+      "estadio": "Arena do Grêmio"
+    },
+    {
+      "data": "2026-09-06",
+      "hora": "16:00",
+      "time": "Inter",
+      "adversario": "Santos",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-09-07",
+      "hora": "20:00",
+      "time": "Grêmio",
+      "adversario": "Vitória",
+      "competicao": "Brasileirão",
+      "estadio": "Barradão",
+      "local": "fora"
+    },
+    {
+      "data": "2026-09-12",
+      "time": "Grêmio",
+      "adversario": "Vasco da Gama",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-09-12",
+      "time": "Inter",
+      "adversario": "Chapecoense",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Arena Condá"
+    },
+    {
+      "data": "2026-09-19",
+      "time": "Grêmio",
+      "adversario": "Palmeiras",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-09-19",
+      "time": "Inter",
+      "adversario": "São Paulo",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "MorumBIS"
+    },
+    {
+      "data": "2026-10-07",
+      "time": "Grêmio",
+      "adversario": "Remo",
+      "competicao": "Brasileirão",
+      "estadio": "Mangueirão",
+      "local": "fora"
+    },
+    {
+      "data": "2026-10-07",
+      "time": "Inter",
+      "adversario": "Corinthians",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-10-11",
+      "time": "Grenal",
+      "competicao": "Brasileirão",
+      "mandante": "Grêmio",
+      "estadio": "Arena do Grêmio",
+      "hora": "17:30"
+    },
+    {
+      "data": "2026-10-17",
+      "time": "Grêmio",
+      "adversario": "Cruzeiro",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-10-17",
+      "time": "Inter",
+      "adversario": "Mirassol",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Estádio Maião"
+    },
+    {
+      "data": "2026-10-24",
+      "time": "Grêmio",
+      "adversario": "Coritiba",
+      "competicao": "Brasileirão",
+      "estadio": "Couto Pereira",
+      "local": "fora"
+    },
+    {
+      "data": "2026-10-24",
+      "time": "Inter",
+      "adversario": "Botafogo",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-10-28",
+      "time": "Grêmio",
+      "adversario": "Athletico-PR",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-10-28",
+      "time": "Inter",
+      "adversario": "Fluminense",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Maracanã"
+    },
+    {
+      "data": "2026-11-04",
+      "time": "Grêmio",
+      "adversario": "Flamengo",
+      "competicao": "Brasileirão",
+      "estadio": "Maracanã",
+      "local": "fora"
+    },
+    {
+      "data": "2026-11-04",
+      "time": "Inter",
+      "adversario": "Coritiba",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-11-18",
+      "time": "Grêmio",
+      "adversario": "Bahia",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-11-18",
+      "time": "Inter",
+      "adversario": "Vasco da Gama",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "São Januário"
+    },
+    {
+      "data": "2026-11-21",
+      "time": "Grêmio",
+      "adversario": "Santos",
+      "competicao": "Brasileirão",
+      "estadio": "Vila Belmiro",
+      "local": "fora"
+    },
+    {
+      "data": "2026-11-21",
+      "time": "Inter",
+      "adversario": "Vitória",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-11-28",
+      "time": "Grêmio",
+      "adversario": "Corinthians",
+      "competicao": "Brasileirão",
+      "estadio": "Neo Química Arena",
+      "local": "fora"
+    },
+    {
+      "data": "2026-11-28",
+      "time": "Inter",
+      "adversario": "Red Bull Bragantino",
+      "competicao": "Brasileirão",
+      "local": "casa",
+      "estadio": "Beira-Rio"
+    },
+    {
+      "data": "2026-12-02",
+      "time": "Grêmio",
+      "adversario": "Mirassol",
+      "competicao": "Brasileirão",
+      "estadio": "Arena do Grêmio",
+      "local": "casa"
+    },
+    {
+      "data": "2026-12-02",
+      "time": "Inter",
+      "adversario": "Cruzeiro",
+      "competicao": "Brasileirão",
+      "local": "fora",
+      "estadio": "Mineirão"
+    }
+  ],
+  "society_locais": {
+    "2026-10-08": {
+      "nome": "GV Sport",
+      "endereco": "",
+      "maps": "https://share.google/gTT4fEF1EfuDAglrO"
+    }
+  }
+}
